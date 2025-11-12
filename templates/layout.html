@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <title>{{page_name}}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+    <body>
+        <header>
+            <h1>{{page_name}}</h1>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/list">Lista</a></li>
+                </ul>
+            </nav>
+        </header>
+        {% block body %}{% endblock %}
+    </body>
+</html>

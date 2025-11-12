@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}Lista de Itens{% endblock %}
+
+{% block body %}
+  <h2>Itens</h2>
+  <ul>
+    {% for usuario in usuarios %}
+      <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
